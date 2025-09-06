@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<link rel="canonical" href="https://databridgeacademy.com">
+    
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    
+
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold gradient-text">
+                        <i class="fas fa-bridge mr-2"></i>DataBridge Academy
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#courses" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Courses</a>
+                    <a href="#services" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">About</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Pricing</a>
+                    <div class="theme-toggle" id="themeToggle"></div>
+                    <button onclick="openModal('authModal')" class="btn-primary text-white px-6 py-2 rounded-full font-medium">Get Started</button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center space-x-4">
+                    <div class="theme-toggle" id="themeToggleMobile"></div>
+                    <button id="mobileMenuBtn" class="text-gray-700 hover:text-purple-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden mobile-menu absolute top-16 left-0 w-full bg-white shadow-lg z-40">
+            <div class="px-4 py-2 space-y-4">
+                <a href="#courses" class="block text-gray-700 hover:text-purple-600 font-medium py-2">Courses</a>
+                <a href="#services" class="block text-gray-700 hover:text-purple-600 font-medium py-2">Services</a>
+                <a href="#about" class="block text-gray-700 hover:text-purple-600 font-medium py-2">About</a>
+                <a href="#pricing" class="block text-gray-700 hover:text-purple-600 font-medium py-2">Pricing</a>
+                <button onclick="openModal('authModal')" class="btn-primary text-white px-6 py-2 rounded-full font-medium w-full">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+                        From Excel Expert to 
+                        <span class="text-yellow-300">Data Science Professional</span>
+                    </h1>
+                    <p class="text-lg md:text-xl mb-8 text-gray-100">
+                        Master the complete journey from business spreadsheets to advanced analytics. Bridge the gap between traditional Excel skills and modern data science with expert guidance from Stephen Muema.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="startFreeTrial()" class="bg-white text-purple-700 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-50 transition duration-300">
+                            <i class="fas fa-play mr-2"></i>Start Free 7-Day Trial
+                        </button>
+                        <a href="tel:+254740624253" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-purple-700 transition duration-300 text-center">
+                            <i class="fas fa-phone mr-2"></i>Book Consultation
+                        </a>
+                    </div>
+                    <div class="mt-12 grid grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="text-2xl md:text-3xl font-bold text-yellow-300">500+</div>
+                            <div class="text-sm text-gray-200">Students Trained</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl md:text-3xl font-bold text-yellow-300">98%</div>
+                            <div class="text-sm text-gray-200">Success Rate</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl md:text-3xl font-bold text-yellow-300">4.9/5</div>
+                            <div class="text-sm text-gray-200">Student Rating</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-2xl">
+                    <div class="text-center mb-6">
+                        <div class="w-24 h-24 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-user-graduate text-white text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Stephen Muema</h3>
+                        <p class="text-purple-600 font-medium">Mathematics Graduate & Data Science Expert</p>
+                        <div class="bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-medium mt-3">
+                            <i class="fas fa-star mr-1"></i>Currently Training at Moringa School
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Excel Wizard & Power BI Expert</span>
+                        </div>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Python & SQL Analytics Specialist</span>
+                        </div>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Business Intelligence Consultant</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex space-x-3">
+                        <a href="mailto:musyokas753@gmail.com" class="flex-1 bg-blue-500 text-white py-2 px-4 rounded-lg text-center text-sm font-medium hover:bg-blue-600 transition-colors">
+                            <i class="fas fa-envelope mr-1"></i>Email
+                        </a>
+                        <a href="https://www.linkedin.com/in/stephen-muema-617339359" target="_blank" class="flex-1 bg-blue-700 text-white py-2 px-4 rounded-lg text-center text-sm font-medium hover:bg-blue-800 transition-colors">
+                            <i class="fab fa-linkedin mr-1"></i>LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Paths Section -->
+    <section id="courses" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Choose Your Learning Path</h2>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Structured learning paths designed to take you from Excel basics to advanced data science, with real-world projects and hands-on experience.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Path 1: Excel to Business Analyst -->
+                <div class="learning-path-card bg-gradient-to-br from-green-400 to-blue-500 rounded-2xl p-6 text-white card-hover cursor-pointer" onclick="startCourse('excel-business')">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-file-excel text-4xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Excel Power User to Business Analyst</h3>
+                        <div class="bg-white bg-opacity-20 rounded-full px-3 py-1 text-sm">4-6 weeks • 24 lessons</div>
+                    </div>
+                    <ul class="space-y-2 text-sm mb-6">
+                        <li><i class="fas fa-check mr-2"></i>Advanced Excel Functions & Formulas</li>
+                        <li><i class="fas fa-check mr-2"></i>PivotTables & Dynamic Charts</li>
+                        <li><i class="fas fa-check mr-2"></i>Data Visualization Mastery</li>
+                        <li><i class="fas fa-check mr-2"></i>Interactive Business Dashboards</li>
+                        <li><i class="fas fa-check mr-2"></i>Financial Modeling Basics</li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold mb-2">$199</div>
+                        <div class="bg-white text-green-600 px-6 py-2 rounded-full font-semibold w-full hover:bg-gray-50 transition duration-300 text-center">
+                            Start Learning
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Path 2: Business Intelligence -->
+                <div class="learning-path-card bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl p-6 text-white card-hover cursor-pointer" onclick="startCourse('business-intelligence')">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-database text-4xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Business Intelligence with Excel & SQL</h3>
+                        <div class="bg-white bg-opacity-20 rounded-full px-3 py-1 text-sm">6-8 weeks • 36 lessons</div>
+                    </div>
+                    <ul class="space-y-2 text-sm mb-6">
+                        <li><i class="fas fa-check mr-2"></i>SQL Fundamentals & Advanced Queries</li>
+                        <li><i class="fas fa-check mr-2"></i>Power Query & Power BI</li>
+                        <li><i class="fas fa-check mr-2"></i>Data Modeling & ETL Processes</li>
+                        <li><i class="fas fa-check mr-2"></i>Interactive Reports & KPI Dashboards</li>
+                        <li><i class="fas fa-check mr-2"></i>Database Design Principles</li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold mb-2">$299</div>
+                        <div class="bg-white text-purple-600 px-6 py-2 rounded-full font-semibold w-full hover:bg-gray-50 transition duration-300 text-center">
+                            Start Learning
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Path 3: Python Data Analysis (Most Popular) -->
+                <div class="learning-path-card bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl p-6 text-white card-hover border-4 border-yellow-400 relative cursor-pointer" onclick="startCourse('python-data-analysis')">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-gray-800 px-4 py-1 rounded-full text-xs font-bold">
+                        MOST POPULAR
+                    </div>
+                    <div class="text-center mb-6">
+                        <i class="fab fa-python text-4xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">From Excel to Python Data Analysis</h3>
+                        <div class="bg-white bg-opacity-20 rounded-full px-3 py-1 text-sm">8-12 weeks • 48 lessons</div>
+                    </div>
+                    <ul class="space-y-2 text-sm mb-6">
+                        <li><i class="fas fa-check mr-2"></i>Python Fundamentals & Syntax</li>
+                        <li><i class="fas fa-check mr-2"></i>Pandas & NumPy Mastery</li>
+                        <li><i class="fas fa-check mr-2"></i>Data Visualization (Matplotlib/Seaborn)</li>
+                        <li><i class="fas fa-check mr-2"></i>Machine Learning Basics (Scikit-learn)</li>
+                        <li><i class="fas fa-check mr-2"></i>Real-world Projects Portfolio</li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold mb-2">$399</div>
+                        <div class="bg-yellow-400 text-gray-800 px-6 py-2 rounded-full font-semibold w-full hover:bg-yellow-300 transition duration-300 text-center">
+                            Start Learning
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Path 4: Financial Modeling -->
+                <div class="learning-path-card bg-gradient-to-br from-red-500 to-orange-500 rounded-2xl p-6 text-white card-hover cursor-pointer" onclick="startCourse('financial-modeling')">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-chart-line text-4xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Financial Modeling & Analysis Mastery</h3>
+                        <div class="bg-white bg-opacity-20 rounded-full px-3 py-1 text-sm">6 weeks • 30 lessons</div>
+                    </div>
+                    <ul class="space-y-2 text-sm mb-6">
+                        <li><i class="fas fa-check mr-2"></i>Financial Statement Analysis</li>
+                        <li><i class="fas fa-check mr-2"></i>DCF & Valuation Models</li>
+                        <li><i class="fas fa-check mr-2"></i>Risk Analysis & Monte Carlo</li>
+                        <li><i class="fas fa-check mr-2"></i>Investment Analytics & Portfolio</li>
+                        <li><i class="fas fa-check mr-2"></i>Corporate Finance Applications</li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold mb-2">$249</div>
+                        <div class="bg-white text-red-600 px-6 py-2 rounded-full font-semibold w-full hover:bg-gray-50 transition duration-300 text-center">
+                            Start Learning
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bundle Offer -->
+            <div class="mt-16 bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-8 text-white text-center">
+                <h3 class="text-2xl md:text-3xl font-bold mb-4">Complete Data Science Transformation Bundle</h3>
+                <p class="text-lg md:text-xl mb-6">Get all 4 learning paths + exclusive bonuses and save 40%</p>
+                <div class="flex items-center justify-center gap-4 mb-6 flex-wrap">
+                    <span class="text-xl md:text-2xl line-through opacity-75">$1,146</span>
+                    <span class="text-3xl md:text-4xl font-bold text-yellow-300">$699</span>
+                    <span class="bg-red-500 px-3 py-1 rounded-full text-sm font-bold">SAVE $447</span>
+                </div>
+                <button onclick="startCourse('complete-bundle')" class="bg-yellow-400 text-gray-800 px-8 md:px-12 py-4 rounded-full font-bold text-lg md:text-xl hover:bg-yellow-300 transition duration-300">
+                    <i class="fas fa-rocket mr-2"></i>Get Complete Bundle
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Content Modal -->
+    <div id="courseModal" class="modal">
+        <div class="bg-white rounded-2xl max-w-6xl mx-4 max-h-screen overflow-y-auto">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+                <h2 id="courseTitle" class="text-2xl font-bold text-gray-800">Course Content</h2>
+                <button onclick="closeModal('courseModal')" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div id="courseContent" class="p-6">
+                <!-- Course content will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- About Instructor -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Meet Your Instructor</h2>
+                    <h3 class="text-2xl font-semibold text-purple-600 mb-4">Stephen Muema</h3>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Mathematics Graduate & Data Science Expert with a passion for bridging traditional business tools with modern analytics. Currently training at Moringa School, Stephen brings real-world experience in transforming businesses through data-driven insights.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8">
+                        With over 5 years of experience in data analytics and having trained 500+ professionals, Stephen specializes in making complex concepts accessible and practical for business professionals transitioning to data science careers.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                            <i class="fas fa-file-excel text-3xl text-green-600 mb-3"></i>
+                            <h4 class="font-bold text-gray-800 mb-2">Excel Wizard</h4>
+                            <p class="text-gray-600 text-sm">Advanced Excel functions, Power Query, VBA, and dashboard creation for business intelligence</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                            <i class="fas fa-chart-bar text-3xl text-blue-600 mb-3"></i>
+                            <h4 class="font-bold text-gray-800 mb-2">Analytics Expert</h4>
+                            <p class="text-gray-600 text-sm">Python, SQL, R, and machine learning for comprehensive business intelligence solutions</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                            <i class="fas fa-users text-3xl text-purple-600 mb-3"></i>
+                            <h4 class="font-bold text-gray-800 mb-2">Certified Trainer</h4>
+                            <p class="text-gray-600 text-sm">Currently training professionals at Moringa School with proven curriculum and methodology</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                            <i class="fas fa-briefcase text-3xl text-orange-600 mb-3"></i>
+                            <h4 class="font-bold text-gray-800 mb-2">Business Consultant</h4>
+                            <p class="text-gray-600 text-sm">Helping companies transition to data-driven decision making with measurable ROI</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4">
+                        <a href="mailto:musyokas753@gmail.com" class="btn-primary text-white px-6 py-3 rounded-full font-semibold">
+                            <i class="fas fa-envelope mr-2"></i>Contact Stephen
+                        </a>
+                        <a href="tel:+254740624253" class="btn-secondary px-6 py-3 rounded-full font-semibold">
+                            <i class="fas fa-phone mr-2"></i>Book Call
+                        </a>
+                        <a href="https://www.linkedin.com/in/stephen-muema-617339359" target="_blank" class="btn-secondary px-6 py-3 rounded-full font-semibold">
+                            <i class="fab fa-linkedin mr-2"></i>LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-2xl">
+                    <div class="text-center mb-6">
+                        <div class="w-32 h-32 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-user text-white text-5xl"></i>
+                        </div>
+                        <div class="bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-medium inline-block mb-4">
+                            <i class="fas fa-circle text-green-500 text-xs mr-2"></i>Available for Consultation
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                            <span class="font-medium text-gray-700">Experience</span>
+                            <span class="text-purple-600 font-semibold">5+ Years</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                            <span class="font-medium text-gray-700">Students Trained</span>
+                            <span class="text-purple-600 font-semibold">500+</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                            <span class="font-medium text-gray-700">Success Rate</span>
+                            <span class="text-green-600 font-semibold">98%</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                            <span class="font-medium text-gray-700">Rating</span>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-500 mr-2">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="text-purple-600 font-semibold">4.9/5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-purple-50 rounded-lg">
+                        <h4 class="font-bold text-purple-800 mb-2">Current Focus</h4>
+                        <p class="text-purple-700 text-sm">Training the next generation of data scientists at Moringa School while developing innovative curriculum that bridges traditional business skills with modern analytics capabilities.</p>
+                    </div>
+                    
+                    <div class="mt-6 p-4 bg-blue-50 rounded-lg">
+                        <h4 class="font-bold text-blue-800 mb-2">Certifications & Education</h4>
+                        <ul class="text-blue-700 text-sm space-y-1">
+                            <li>• Mathematics Graduate</li>
+                            <li>• Microsoft Excel Expert Certified</li>
+                            <li>• Python Data Science Specialist</li>
+                            <li>• Business Intelligence Professional</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Professional Services</h2>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Beyond courses, we offer comprehensive business intelligence and data analytics consulting services to transform your organization's data capabilities.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Consulting -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-consulting text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Data Analytics Consulting</h3>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Business Intelligence Strategy Development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Custom Dashboard Development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Process Automation & Optimization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Data Migration & Quality Cleanup</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Performance KPI Implementation</span>
+                        </li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-2">$150/hr</div>
+                        <p class="text-sm text-gray-600 mb-4">Minimum 5 hours • Free initial consultation</p>
+                        <a href="tel:+254740624253" class="btn-primary text-white px-8 py-3 rounded-full font-semibold w-full block text-center">
+                            Book Consultation
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Templates -->
+                <div class="bg-gradient-to-br from-green-50 to-blue-50 rounded-2xl p-8 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-green-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-file-download text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Premium Templates & Tools</h3>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Financial Models & Forecasting Templates</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Interactive Business Dashboards</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Data Analysis & Reporting Tools</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Python Scripts & Automation Tools</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">SQL Query Libraries</span>
+                        </li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-green-600 mb-2">$15-$99</div>
+                        <p class="text-sm text-gray-600 mb-4">Instant download • 30-day money back</p>
+                        <button onclick="openTemplateStore()" class="bg-green-500 text-white px-8 py-3 rounded-full font-semibold w-full hover:bg-green-600 transition duration-300">
+                            Browse Templates
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Corporate Training -->
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-purple-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-users text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Corporate Training Programs</h3>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Team Excel & Analytics Training</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Data Science Workshops</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Custom Curriculum Development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">On-site & Virtual Training</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Ongoing Support & Mentoring</span>
+                        </li>
+                    </ul>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-purple-600 mb-2">$3,500+</div>
+                        <p class="text-sm text-gray-600 mb-4">Group rates available • Custom pricing</p>
+                        <a href="mailto:musyokas753@gmail.com?subject=Corporate Training Inquiry" class="bg-purple-500 text-white px-8 py-3 rounded-full font-semibold w-full hover:bg-purple-600 transition duration-300 block text-center">
+                            Get Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Choose Your Plan</h2>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Flexible pricing options designed to fit your learning goals and budget. Start free and upgrade as you progress through your data science journey.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Free Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Explorer</h3>
+                        <div class="text-4xl font-bold text-gray-800 mb-2">Free</div>
+                        <p class="text-gray-600">Perfect for getting started</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Access to 3 free introductory courses</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Basic Excel templates library</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Community forum access</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Weekly newsletter with tips</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Progress tracking dashboard</span>
+                        </li>
+                    </ul>
+                    <button onclick="startFreeTrial()" class="btn-secondary w-full py-3 rounded-full font-semibold transition duration-300">
+                        Start Free
+                    </button>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl card-hover border-4 border-purple-500 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-purple-500 text-white px-6 py-2 rounded-full text-sm font-bold">
+                        MOST POPULAR
+                    </div>
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Professional</h3>
+                        <div class="text-4xl font-bold text-purple-600 mb-2">$29<span class="text-lg text-gray-600">/month</span></div>
+                        <p class="text-gray-600">For serious learners</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>All learning paths full access</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Premium templates & tools library</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>1-on-1 monthly mentoring sessions</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Certificate of completion</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Priority email & WhatsApp support</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Career guidance & job placement help</span>
+                        </li>
+                    </ul>
+                    <button onclick="startFreeTrial()" class="btn-primary text-white w-full py-3 rounded-full font-semibold">
+                        Start 7-Day Free Trial
+                    </button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Enterprise</h3>
+                        <div class="text-4xl font-bold text-gray-800 mb-2">Custom</div>
+                        <p class="text-gray-600">For teams and organizations</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Custom training programs</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Dedicated account manager</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>On-site training available</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Team analytics & reporting</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>24/7 priority support</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span>Custom integrations & APIs</span>
+                        </li>
+                    </ul>
+                    <a href="mailto:musyokas753@gmail.com?subject=Enterprise Plan Inquiry" class="bg-gray-800 text-white w-full py-3 rounded-full font-semibold hover:bg-gray-700 transition duration-300 block text-center">
+                        Contact Sales
+                    </a>
+                </div>
+            </div>
+
+            <!-- Money Back Guarantee -->
+            <div class="mt-16 text-center">
+                <div class="bg-white rounded-2xl p-8 shadow-lg inline-block max-w-md">
+                    <i class="fas fa-shield-alt text-4xl text-green-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">30-Day Money-Back Guarantee</h3>
+                    <p class="text-gray-600">Not satisfied with your learning experience? Get a full refund within 30 days, no questions asked.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Student Success Stories</h2>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Real transformations from real people who successfully bridged the gap from Excel to data science and advanced their careers.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Sarah Kimani</h4>
+                            <p class="text-sm text-gray-600">Financial Analyst → Senior Data Analyst</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Stephen's Excel to Python course completely transformed my career trajectory. I went from basic spreadsheet analysis to building automated financial models and predictive analytics dashboards. Got promoted within 3 months of completing the course!"</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex text-yellow-500">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">Python Data Analysis Path</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Michael Rotich</h4>
+                            <p class="text-sm text-gray-600">Business Owner → Data-Driven CEO</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"The Business Intelligence course helped me understand my company's data like never before. Revenue increased 35% after implementing the KPI dashboards and automated reporting systems Stephen taught us. ROI was incredible!"</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex text-yellow-500">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">BI with Excel & SQL</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Grace Mwangi</h4>
+                            <p class="text-sm text-gray-600">HR Assistant → Data Scientist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Started as an Excel user in HR, now I'm a data scientist at a tech startup! Stephen's structured approach and personal mentoring made this seemingly impossible transition smooth and achievable. The support was incredible."</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex text-yellow-500">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">Complete Bundle</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Success Metrics -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="bg-blue-50 rounded-2xl p-6">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">85%</div>
+                    <div class="text-sm text-gray-600">Career Advancement</div>
+                </div>
+                <div class="bg-green-50 rounded-2xl p-6">
+                    <div class="text-3xl font-bold text-green-600 mb-2">$25K</div>
+                    <div class="text-sm text-gray-600">Average Salary Increase</div>
+                </div>
+                <div class="bg-purple-50 rounded-2xl p-6">
+                    <div class="text-3xl font-bold text-purple-600 mb-2">92%</div>
+                    <div class="text-sm text-gray-600">Course Completion Rate</div>
+                </div>
+                <div class="bg-orange-50 rounded-2xl p-6">
+                    <div class="text-3xl font-bold text-orange-600 mb-2">4.9/5</div>
+                    <div class="text-sm text-gray-600">Student Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="py-20 gradient-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Stay Updated with Latest Tips & Trends</h2>
+                <p class="text-lg md:text-xl mb-8 text-gray-100">Get weekly Excel tips, data science insights, Python tutorials, and exclusive course updates delivered straight to your inbox. Join 2,500+ professionals already learning!</p>
+                
+                <form id="newsletterForm" class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email address" required
+                           class="flex-1 px-6 py-4 rounded-full text-gray-800 text-lg focus:outline-none focus:ring-4 focus:ring-white focus:ring-opacity-30">
+                    <button type="submit" class="bg-yellow-400 text-gray-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-300 transition duration-300">
+                        <i class="fas fa-envelope mr-2"></i>Subscribe
+                    </button>
+                </form>
+                
+                <div class="mt-6 flex items-center justify-center text-sm text-gray-200">
+                    <i class="fas fa-lock mr-2"></i>
+                    <span>Your privacy is protected. Unsubscribe at any time. No spam, ever.</span>
+                </div>
+                
+                <div class="mt-6 text-sm text-gray-200">
+                    <p>📊 Weekly Excel Tips • 🐍 Python Tutorials • 💼 Career Advice • 🚀 Industry Trends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-8">Ready to Transform Your Career?</h2>
+                    <p class="text-lg md:text-xl text-gray-300 mb-8">
+                        Join hundreds of professionals who have successfully bridged from Excel to data science. Start your transformation journey today with expert guidance and proven methodology.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-2xl text-purple-400 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Email</div>
+                                <a href="mailto:musyokas753@gmail.com" class="text-gray-300 hover:text-white transition-colors">musyokas753@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-2xl text-purple-400 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Phone & WhatsApp</div>
+                                <a href="tel:+254740624253" class="text-gray-300 hover:text-white transition-colors">+254 740 624 253</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-2xl text-purple-400 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Location</div>
+                                <div class="text-gray-300">Nairobi, Kenya (Online Worldwide)</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <i class="fas fa-clock text-2xl text-purple-400 mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Response Time</div>
+                                <div class="text-gray-300">Within 24 hours (Usually same day)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold mb-4">Connect with Stephen</h3>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/stephen-muema-617339359" target="_blank" class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:musyokas753@gmail.com" class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center hover:bg-red-700 transition duration-300">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://wa.me/254740624253" target="_blank" class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center hover:bg-green-700 transition duration-300">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="tel:+254740624253" class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center hover:bg-blue-600 transition duration-300">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Start Form -->
+                <div class="bg-gray-800 rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold mb-6">Get Started Today</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Full Name *</label>
+                            <input type="text" id="fullName" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-purple-500 focus:outline-none text-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Email Address *</label>
+                            <input type="email" id="email" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-purple-500 focus:outline-none text-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-purple-500 focus:outline-none text-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Current Skill Level</label>
+                            <select id="skillLevel" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-purple-500 focus:outline-none text-white">
+                                <option value="">Select your level</option>
+                                <option value="beginner">Beginner (Basic Excel)</option>
+                                <option value="intermediate">Intermediate (Advanced Excel)</option>
+                                <option value="advanced">Advanced (Some Programming)</option>
+                                <option value="expert">Expert (Ready for Data Science)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Learning Goal</label>
+                            <select id="learningGoal" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-purple-500 focus:outline-none text-white">
+                                <option value="">Select your goal</option>
+                                <option value="business-analytics">Business Analytics & BI</option>
+                                <option value="data-science-career">Data Science Career Switch</option>
+                                <option value="improve-current-role">Improve Current Job Performance</option>
+                                <option value="start-consulting">Start Data Consulting Business</option>
+                                <option value="corporate-training">Corporate Team Training</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Additional Message</label>
+                            <textarea id="message" rows="3" class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-purple-500 focus:outline-none text-white" placeholder="Tell us about your specific needs or questions..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary text-white w-full py-4 rounded-lg font-semibold text-lg">
+                            <i class="fas fa-rocket mr-2"></i>Start My Transformation
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Payment Methods -->
+            <div class="mt-16 pt-8 border-t border-gray-700">
+                <div class="text-center">
+                    <h3 class="text-xl font-bold mb-6">Secure Payment Methods Accepted</h3>
+                    <div class="flex justify-center items-center space-x-8 text-3xl text-gray-400 flex-wrap gap-4">
+                        <a href="https://paypal.me/musyokas753" target="_blank" class="hover:text-blue-500 transition duration-300 flex items-center">
+                            <i class="fab fa-paypal mr-2"></i>
+                            <span class="text-sm">PayPal</span>
+                        </a>
+                        <div class="hover:text-blue-600 transition duration-300 flex items-center">
+                            <i class="fab fa-cc-visa mr-2"></i>
+                            <span class="text-sm">Visa</span>
+                        </div>
+                        <div class="hover:text-red-500 transition duration-300 flex items-center">
+                            <i class="fab fa-cc-mastercard mr-2"></i>
+                            <span class="text-sm">Mastercard</span>
+                        </div>
+                        <div class="hover:text-green-500 transition duration-300 flex items-center">
+                            <i class="fas fa-mobile-alt mr-2"></i>
+                            <span class="text-sm">M-Pesa</span>
+                        </div>
+                        <div class="hover:text-orange-500 transition duration-300 flex items-center">
+                            <i class="fas fa-university mr-2"></i>
+                            <span class="text-sm">Bank Transfer</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-4">All payments are secured with 256-bit SSL encryption</p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="mt-16 pt-8 border-t border-gray-700">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="text-2xl font-bold gradient-text mb-4 md:mb-0">
+                        <i class="fas fa-bridge mr-2"></i>DataBridge Academy
+                    </div>
+                    <div class="text-gray-400 text-center md:text-right">
+                        <p>&copy; 2024 DataBridge Academy. All rights reserved.</p>
+                        <p class="text-sm mt-1">Transforming careers through data education • Founded by Stephen Muema</p>
+                        <div class="flex justify-center md:justify-end space-x-4 mt-2 text-sm">
+                            <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                            <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                            <a href="#" class="hover:text-white transition-colors">Refund Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authentication Modal -->
+    <div id="authModal" class="modal">
+        <div class="bg-white rounded-2xl max-w-md mx-4 w-full">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+                <h2 id="authTitle" class="text-2xl font-bold text-gray-800">Get Started</h2>
+                <button onclick="closeModal('authModal')" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="p-6">
+                <!-- Login Form -->
+                <form id="loginForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Email Address</label>
+                        <input type="email" id="loginEmail" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Password</label>
+                        <input type="password" id="loginPassword" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                    </div>
+                    <button type="submit" class="btn-primary text-white w-full py-3 rounded-lg font-semibold">
+                        Sign In
+                    </button>
+                </form>
+
+                <!-- Register Form -->
+                <form id="registerForm" class="space-y-4" style="display: none;">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Full Name</label>
+                        <input type="text" id="registerName" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Email Address</label>
+                        <input type="email" id="registerEmail" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Password</label>
+                        <input type="password" id="registerPassword" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                        <div class="text-xs text-gray-500 mt-1">Minimum 8 characters, include uppercase, lowercase, and number</div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Confirm Password</label>
+                        <input type="password" id="confirmPassword" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:outline-none">
+                    </div>
+                    <div class="flex items-start">
+                        <input type="checkbox" id="agreeTerms" required class="mt-1 mr-2">
+                        <label for="agreeTerms" class="text-sm text-gray-600">I agree to the Terms of Service and Privacy Policy</label>
+                    </div>
+                    <button type="submit" class="btn-primary text-white w-full py-3 rounded-lg font-semibold">
+                        Create Account
+                    </button>
+                </form>
+
+                <div class="mt-6 text-center">
+                    <button id="switchAuthMode" class="text-purple-600 hover:text-purple-700 font-medium">
+                        Don't have an account? Sign up
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/254740624253?text=Hi%20Stephen,%20I'm%20interested%20in%20learning%20more%20about%20DataBridge%20Academy%20courses" target="_blank" class="floating-whatsapp no-print">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Notification Container -->
+    <div id="notification" class="notification"></div>
+
+    <!-- JavaScript -->
+    
+
+    <!-- Schema.org structured data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "DataBridge Academy",
+        "description": "Transform your career from Excel expert to data science professional with comprehensive online courses",
+        "url": "https://databridgeacademy.com",
+        "logo": "https://databridgeacademy.com/logo.png",
+        "founder": {
+            "@type": "Person",
+            "name": "Stephen Muema",
+            "jobTitle": "Data Science Expert & Mathematics Graduate",
+            "email": "musyokas753@gmail.com",
+            "telephone": "+254740624253"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Nairobi",
+            "addressCountry": "Kenya"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/stephen-muema-617339359"
+        ],
+        "course": [
+            {
+                "@type": "Course",
+                "name": "Excel Power User to Business Analyst",
+                "description": "Advanced Excel training for business analysis",
+                "provider": "DataBridge Academy",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "199",
+                    "priceCurrency": "USD"
+                }
+            },
+            {
+                "@type": "Course",
+                "name": "Business Intelligence with Excel & SQL",
+                "description": "Comprehensive BI training with SQL and Power BI",
+                "provider": "DataBridge Academy",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "299",
+                    "priceCurrency": "USD"
+                }
+            },
+            {
+                "@type": "Course",
+                "name": "From Excel to Python Data Analysis",
+                "description": "Complete transition from Excel to Python for data science",
+                "provider": "DataBridge Academy",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "399",
+                    "priceCurrency": "USD"
+                }
+            }
+        ]
+    }
+    </script>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
